@@ -263,4 +263,4 @@ curl http://127.0.0.1:8000/resume/status
 
 **Mahima Patle**
 
-Built as a college mini-project using FastAPI, Groq and vanilla JavaScript.
+Built as a mini-project using FastAPI, Groq and vanilla JavaScript.
